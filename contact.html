@@ -18,7 +18,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <img src="assets/icon/HandiAcces.svg" alt="" width="40" height="40">
+        <img src="assets/icon/HandiAcces.svg" alt="" aria-hidden="true" width="40" height="40">
         <span>HandiAccès</span>
         <span class="sr-only"> - Retour à l'accueil</span>
       </a>
@@ -33,13 +33,149 @@
   </header>
 
   <main id="main-content">
-    <h1>//TODO : Contact</h1>
+    <section class="page-hero page-hero--compact" aria-labelledby="contact-title">
+      <div class="page-hero-inner">
+        <p class="section-eyebrow">Échangeons</p>
+        <h1 id="contact-title">Contactez-nous</h1>
+        <p class="section-lead">
+          Décrivez-nous votre besoin. Les champs marqués d’un astérisque sont obligatoires.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-form-title">
+      <div class="contact-container">
+        <div class="section-header">
+          <h2 id="contact-form-title">Votre demande</h2>
+          <p class="section-lead">Nous vous répondrons sous 48 heures ouvrées.</p>
+        </div>
+
+        <div
+          id="error-summary"
+          class="error-summary"
+          role="alert"
+          tabindex="-1"
+          hidden
+        >
+          <h3>Le formulaire contient des erreurs</h3>
+          <p>Corrigez les champs suivants :</p>
+          <ul id="error-summary-list"></ul>
+        </div>
+
+        <div
+          id="form-success"
+          class="form-success"
+          role="status"
+          tabindex="-1"
+          hidden
+        >
+          Votre message a bien été préparé. Merci, nous vous répondrons prochainement.
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="last-name">
+                Nom <span aria-hidden="true">*</span>
+                <span class="sr-only">(obligatoire)</span>
+              </label>
+              <input
+                type="text"
+                id="last-name"
+                name="lastName"
+                autocomplete="family-name"
+                aria-required="true"
+                aria-invalid="false"
+                aria-describedby="lastName-error"
+              >
+              <p id="lastName-error" class="field-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="first-name">
+                Prénom <span aria-hidden="true">*</span>
+                <span class="sr-only">(obligatoire)</span>
+              </label>
+              <input
+                type="text"
+                id="first-name"
+                name="firstName"
+                autocomplete="given-name"
+                aria-required="true"
+                aria-invalid="false"
+                aria-describedby="firstName-error"
+              >
+              <p id="firstName-error" class="field-error"></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="email">
+              Email <span aria-hidden="true">*</span>
+              <span class="sr-only">(obligatoire)</span>
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="email-hint email-error"
+            >
+            <p id="email-hint" class="field-hint">Exemple : nom@domaine.fr</p>
+            <p id="email-error" class="field-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="subject">
+              Sujet <span aria-hidden="true">*</span>
+              <span class="sr-only">(obligatoire)</span>
+            </label>
+            <select
+              id="subject"
+              name="subject"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="subject-error"
+            >
+              <option value="">Sélectionnez un sujet</option>
+              <option value="audit">Audit d’accessibilité</option>
+              <option value="formation">Formation</option>
+              <option value="conseil">Conseil</option>
+              <option value="sensibilisation">Sensibilisation</option>
+              <option value="autre">Autre demande</option>
+            </select>
+            <p id="subject-error" class="field-error"></p>
+          </div>
+
+          <div class="form-field">
+            <label for="message">
+              Message <span aria-hidden="true">*</span>
+              <span class="sr-only">(obligatoire)</span>
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="7"
+              aria-required="true"
+              aria-invalid="false"
+              aria-describedby="message-hint message-error"
+            ></textarea>
+            <p id="message-hint" class="field-hint">Précisez votre besoin et vos éventuelles contraintes.</p>
+            <p id="message-error" class="field-error"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Envoyer le message</button>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="footer-inner">
       <a href="index.html" class="logo">
-        <img src="assets/icon/HandiAcces.svg" alt="" width="40" height="40">
+        <img src="assets/icon/HandiAcces.svg" alt="" aria-hidden="true" width="40" height="40">
         <span>HandiAccès</span>
         <span class="sr-only"> - Retour à l'accueil</span>
       </a>
@@ -64,5 +200,6 @@
   </footer>
 
   <script src="assets/js/script.js"></script>
+  <script src="assets/js/contact-form.js"></script>
 </body>
 </html>

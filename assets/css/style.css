@@ -659,6 +659,11 @@ address a:hover {
   margin: 0 auto;
 }
 
+.page-hero--compact {
+  min-height: auto;
+  padding-block: 4rem;
+}
+
 .page-hero h1 {
   font-size: clamp(2rem, 4vw, 2.75rem);
   font-weight: 800;
@@ -841,6 +846,117 @@ address a:hover {
 .accordion-panel a:hover {
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+
+.contact-section {
+  background: var(--color-bg-alt);
+  padding: 4rem 1.5rem 6rem;
+}
+
+.contact-container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.contact-form {
+  padding: 2rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.form-field {
+  margin-bottom: 1.25rem;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-field [aria-invalid="true"] {
+  border-color: var(--color-error);
+}
+
+.field-hint,
+.field-error {
+  margin: 0.35rem 0 0;
+  font-size: 0.875rem;
+}
+
+.field-hint {
+  color: var(--color-text-light);
+}
+
+.field-error {
+  min-height: 1.45em;
+  color: var(--color-error);
+  font-weight: 600;
+}
+
+.error-summary,
+.form-success {
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+}
+
+.error-summary {
+  border: 3px solid var(--color-error);
+}
+
+.error-summary h3,
+.error-summary p {
+  margin-top: 0;
+}
+
+.error-summary ul {
+  margin-bottom: 0;
+}
+
+.error-summary a {
+  color: var(--color-error);
+  font-weight: 700;
+}
+
+.form-success {
+  border: 3px solid var(--color-primary-dark);
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+[hidden] {
+  display: none !important;
 }
 
 .legal-content {
