@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nos services - HandiAccès</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+  <a class="skip-link" href="#main-nav">Aller à la navigation</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/icon/HandiAcces.svg" alt="" width="40" height="40">
+        <span>HandiAccès</span>
+        <span class="sr-only"> - Retour à l'accueil</span>
+      </a>
+
+      <nav id="main-nav" aria-label="Navigation principale">
+        <ul class="main-nav-list">
+          <li><span aria-current="page">Nos services</span></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="page-hero-inner">
+        <p class="section-eyebrow">Nos prestations</p>
+        <h1 id="page-title">Nos services</h1>
+        <p class="section-lead">
+          Découvrez l'ensemble de nos prestations dédiées à l'accessibilité numérique,
+          et retrouvez les réponses aux questions les plus fréquentes.
+        </p>
+      </div>
+    </section>
+
+    <section class="services-list" aria-labelledby="services-title">
+      <div class="section-header">
+        <p class="section-eyebrow">Ce que nous proposons</p>
+        <h2 id="services-title">Nos prestations</h2>
+        <p class="section-lead">Un accompagnement sur mesure, de l'audit à la formation.</p>
+      </div>
+
+      <div class="accordion" id="services-accordion">
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-service-1"
+              id="header-service-1"
+            >
+              Audit d'accessibilité RGAA
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-service-1"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-service-1"
+            hidden
+          >
+            <p>
+              Nous évaluons votre site ou application selon le référentiel RGAA (108 critères),
+              avec un rapport détaillé priorisant les corrections à apporter et des exemples
+              de code pour chaque anomalie relevée.
+            </p>
+            <a href="contact.html" class="service-link">
+              Demander un devis<span class="sr-only"> pour un audit d'accessibilité RGAA</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-service-2"
+              id="header-service-2"
+            >
+              Formation aux outils numériques
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-service-2"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-service-2"
+            hidden
+          >
+            <p>
+              Des ateliers individuels ou collectifs pour apprendre à utiliser un lecteur
+              d'écran, un logiciel de reconnaissance vocale, ou tout autre outil d'assistance
+              adapté à votre situation.
+            </p>
+            <a href="contact.html" class="service-link">
+              Demander un devis<span class="sr-only"> pour la formation aux outils numériques</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-service-3"
+              id="header-service-3"
+            >
+              Conseil en accessibilité numérique
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-service-3"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-service-3"
+            hidden
+          >
+            <p>
+              Accompagnement de vos équipes techniques et design dès la conception d'un
+              projet, pour intégrer l'accessibilité en amont plutôt que de la corriger après coup.
+            </p>
+            <a href="contact.html" class="service-link">
+              Demander un devis<span class="sr-only"> pour du conseil en accessibilité numérique</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-service-4"
+              id="header-service-4"
+            >
+              Sensibilisation en entreprise
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-service-4"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-service-4"
+            hidden
+          >
+            <p>
+              Interventions et mises en situation pour sensibiliser vos collaborateurs aux
+              enjeux du handicap dans le numérique, et faire évoluer durablement les pratiques.
+            </p>
+            <a href="contact.html" class="service-link">
+              Demander un devis<span class="sr-only"> pour une sensibilisation en entreprise</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="services-cta">
+        <a href="contact.html" class="btn btn-primary">Demander un devis</a>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="section-header">
+        <p class="section-eyebrow">FAQ</p>
+        <h2 id="faq-title">Questions fréquentes</h2>
+        <p class="section-lead">Les réponses aux questions que l'on nous pose le plus souvent.</p>
+      </div>
+
+      <div class="accordion" id="faq-accordion">
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-faq-1"
+              id="header-faq-1"
+            >
+              Le RGAA est-il obligatoire pour toutes les organisations ?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-faq-1"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-faq-1"
+            hidden
+          >
+            <p>
+              Il est obligatoire pour les services publics et les entreprises dépassant
+              un certain chiffre d'affaires. Il reste fortement recommandé pour toutes
+              les autres organisations, notamment pour des raisons d'inclusion et de référencement.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-faq-2"
+              id="header-faq-2"
+            >
+              Combien de temps dure un audit d'accessibilité ?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-faq-2"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-faq-2"
+            hidden
+          >
+            <p>
+              Cela dépend de la taille du site, mais comptez en moyenne entre une et
+              trois semaines pour un audit complet incluant le rapport et les préconisations.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-faq-3"
+              id="header-faq-3"
+            >
+              Proposez-vous un suivi après la formation ?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-faq-3"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-faq-3"
+            hidden
+          >
+            <p>
+              Oui, chaque formation inclut un point de suivi à un mois pour répondre aux
+              questions rencontrées en autonomie et ajuster les outils si besoin.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h3 class="accordion-heading">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="false"
+              aria-controls="panel-faq-4"
+              id="header-faq-4"
+            >
+              Comment demander un devis ?
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div
+            id="panel-faq-4"
+            class="accordion-panel"
+            role="region"
+            aria-labelledby="header-faq-4"
+            hidden
+          >
+            <p>
+              Rendez-vous sur notre page <a href="contact.html">Contact</a> et décrivez votre
+              besoin dans le formulaire : nous revenons vers vous sous 48 heures ouvrées.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="faq-cta">
+        <p class="faq-cta-text">D'autres questions ?</p>
+        <a href="contact.html" class="btn btn-primary">Nous contacter</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="index.html" class="logo">
+        <img src="assets/icon/HandiAcces.svg" alt="" width="40" height="40">
+        <span>HandiAccès</span>
+        <span class="sr-only"> - Retour à l'accueil</span>
+      </a>
+
+      <nav aria-label="Liens légaux">
+        <ul class="footer-nav-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          <li><a href="declaration-accessibilite.html">Déclaration d'accessibilité</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer-meta">
+      <address>
+        12 rue de l'Inclusion, 75011 Paris ·
+        <a href="tel:+33100000000">01 00 00 00 00</a> ·
+        <a href="mailto:contact@handiacces.fr">contact@handiacces.fr</a>
+      </address>
+      <p class="footer-copy">&copy; 2026 HandiAccès. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
