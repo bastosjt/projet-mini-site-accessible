@@ -39,13 +39,7 @@ python3 -m http.server 8000
 
 Le site est alors disponible à l’adresse `http://localhost:8000`.
 
-## Tests
-
-Les tests JavaScript utilisent le module de test intégré à Node.js, sans dépendance :
-
-```bash
-node --test tests/contact-form.test.js
-```
+Site en ligne : https://bastosjt.github.io/projet-mini-site-accessible/
 
 ## Fonctionnalités d’accessibilité
 

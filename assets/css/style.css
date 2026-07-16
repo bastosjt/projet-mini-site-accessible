@@ -3,7 +3,7 @@
   --color-primary-dark: #3730a3;
   --color-primary-subtle: #eef2ff;
   --color-text: #0f172a;
-  --color-text-light: #475569;
+  --color-text-light: #334155;
   --color-bg: #ffffff;
   --color-bg-alt: #f8fafc;
   --color-border: #cbd5e1;
@@ -92,7 +92,7 @@ textarea:focus-visible,
 
 .section-eyebrow {
   margin: 0 0 0.75rem;
-  font-size: 0.8rem;
+  font-size: 0.875rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -102,7 +102,7 @@ textarea:focus-visible,
 .section-lead {
   max-width: 540px;
   margin: 0.75rem auto 0;
-  color: var(--color-text-light);
+  color: var(--color-text);
   font-size: 1.05rem;
 }
 
@@ -227,9 +227,7 @@ textarea:focus-visible,
   display: flex;
   align-items: center;
   justify-content: center;
-  background:
-    radial-gradient(ellipse at 50% 0%, var(--color-primary-subtle) 0%, transparent 70%),
-    linear-gradient(180deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
+  background-color: var(--color-bg-alt);
   padding: 2rem 1.5rem;
 }
 
@@ -248,7 +246,7 @@ textarea:focus-visible,
 }
 
 .hero-tagline {
-  color: var(--color-text-light);
+  color: var(--color-text);
   font-size: 1.15rem;
   margin: 0 0 2.25rem;
   line-height: 1.7;
@@ -404,8 +402,8 @@ textarea:focus-visible,
 }
 
 .stats {
+  /* Fond uni (pas de dégradé) pour garantir un contraste AA mesurable */
   background-color: var(--color-primary-dark);
-  background-image: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
   color: #fff;
   padding: 4rem 1.5rem;
 }
@@ -438,7 +436,7 @@ textarea:focus-visible,
 
 .stat-label {
   display: block;
-  color: #e0e7ff;
+  color: #fff;
   margin: 0.5rem 0 0;
   font-size: 0.9rem;
   font-weight: 400;
@@ -647,9 +645,7 @@ address a:hover {
   display: flex;
   align-items: center;
   justify-content: center;
-  background:
-    radial-gradient(ellipse at 50% 0%, var(--color-primary-subtle) 0%, transparent 70%),
-    linear-gradient(180deg, var(--color-bg-alt) 0%, var(--color-bg) 100%);
+  background-color: var(--color-bg-alt);
   padding: 2rem 1.5rem;
   text-align: center;
 }
@@ -892,11 +888,17 @@ address a:hover {
 .form-field textarea {
   width: 100%;
   padding: 0.75rem;
-  border: 2px solid var(--color-border);
+  border: 2px solid #64748b;
   border-radius: var(--radius-sm);
-  background: var(--color-bg);
-  color: var(--color-text);
+  background-color: #ffffff;
+  color: #0f172a;
   font: inherit;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #334155;
+  opacity: 1;
 }
 
 .form-field textarea {
